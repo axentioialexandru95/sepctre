@@ -1,0 +1,7 @@
+id = "Spectre"
+name = "Spectre"
+version = "0.0.1"
+schema_version = 1
+authors = ["Axentioi Alexandru <axentioialexandru95@gmail.com>"]
+description = "Spectre an inline console extension for nextjs, react, node"
+repository = ""

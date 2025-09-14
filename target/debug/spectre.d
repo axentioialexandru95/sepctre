@@ -1,0 +1,1 @@
+/Users/alexandruaxentioi/Herd/specter/target/debug/spectre: /Users/alexandruaxentioi/Herd/specter/spectre/src/../../hooks/node/spectre_hook.js /Users/alexandruaxentioi/Herd/specter/spectre/src/main.rs
